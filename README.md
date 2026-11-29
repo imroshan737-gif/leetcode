@@ -144,4 +144,12 @@ Solutions are synced using LeetHub.
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/imroshan737-gif/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/imroshan737-gif/leetcode/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/imroshan737-gif/leetcode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
