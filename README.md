@@ -53,6 +53,7 @@ Solutions are synced using LeetHub.
 ## Math
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/imroshan737-gif/leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/imroshan737-gif/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/imroshan737-gif/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/imroshan737-gif/leetcode/tree/master/3360-stone-removal-game) |
@@ -81,6 +82,7 @@ Solutions are synced using LeetHub.
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/imroshan737-gif/leetcode/tree/master/0035-search-insert-position) |
+| [1201-ugly-number-iii](https://github.com/imroshan737-gif/leetcode/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/imroshan737-gif/leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
 |  |
@@ -130,6 +132,7 @@ Solutions are synced using LeetHub.
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/imroshan737-gif/leetcode/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/imroshan737-gif/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
 |  |
@@ -155,4 +158,24 @@ Solutions are synced using LeetHub.
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/imroshan737-gif/leetcode/tree/master/2076-process-restricted-friend-requests) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/imroshan737-gif/leetcode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/imroshan737-gif/leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/imroshan737-gif/leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/imroshan737-gif/leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/imroshan737-gif/leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
