@@ -28,6 +28,7 @@ Solutions are synced using LeetHub.
 | ------- |
 | [0018-4sum](https://github.com/imroshan737-gif/leetcode/tree/master/0018-4sum) |
 | [0035-search-insert-position](https://github.com/imroshan737-gif/leetcode/tree/master/0035-search-insert-position) |
+| [1202-smallest-string-with-swaps](https://github.com/imroshan737-gif/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/imroshan737-gif/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/imroshan737-gif/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/imroshan737-gif/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -68,6 +69,7 @@ Solutions are synced using LeetHub.
 ## String
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/imroshan737-gif/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/imroshan737-gif/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/imroshan737-gif/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/imroshan737-gif/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -99,12 +101,14 @@ Solutions are synced using LeetHub.
 |  |
 | ------- |
 | [0018-4sum](https://github.com/imroshan737-gif/leetcode/tree/master/0018-4sum) |
+| [1202-smallest-string-with-swaps](https://github.com/imroshan737-gif/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/imroshan737-gif/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/imroshan737-gif/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/imroshan737-gif/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/imroshan737-gif/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/imroshan737-gif/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/imroshan737-gif/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/imroshan737-gif/leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -115,6 +119,7 @@ Solutions are synced using LeetHub.
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/imroshan737-gif/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/imroshan737-gif/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Design
 |  |
@@ -153,6 +158,7 @@ Solutions are synced using LeetHub.
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/imroshan737-gif/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/imroshan737-gif/leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
@@ -178,4 +184,8 @@ Solutions are synced using LeetHub.
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/imroshan737-gif/leetcode/tree/master/1201-ugly-number-iii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/imroshan737-gif/leetcode/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
