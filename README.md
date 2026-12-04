@@ -75,6 +75,7 @@ Solutions are synced using LeetHub.
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/imroshan737-gif/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/imroshan737-gif/leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/imroshan737-gif/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/imroshan737-gif/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
@@ -91,6 +92,7 @@ Solutions are synced using LeetHub.
 | ------- |
 | [0018-4sum](https://github.com/imroshan737-gif/leetcode/tree/master/0018-4sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/imroshan737-gif/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/imroshan737-gif/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
