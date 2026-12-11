@@ -28,6 +28,7 @@ Solutions are synced using LeetHub.
 | ------- |
 | [0018-4sum](https://github.com/imroshan737-gif/leetcode/tree/master/0018-4sum) |
 | [0035-search-insert-position](https://github.com/imroshan737-gif/leetcode/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/imroshan737-gif/leetcode/tree/master/0066-plus-one) |
 | [1202-smallest-string-with-swaps](https://github.com/imroshan737-gif/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/imroshan737-gif/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/imroshan737-gif/leetcode/tree/master/1357-apply-discount-every-n-orders) |
@@ -59,6 +60,7 @@ Solutions are synced using LeetHub.
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/imroshan737-gif/leetcode/tree/master/0066-plus-one) |
 | [1201-ugly-number-iii](https://github.com/imroshan737-gif/leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/imroshan737-gif/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/imroshan737-gif/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
