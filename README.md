@@ -125,6 +125,7 @@ Solutions are synced using LeetHub.
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/imroshan737-gif/leetcode/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/imroshan737-gif/leetcode/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/imroshan737-gif/leetcode/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/imroshan737-gif/leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
@@ -304,4 +305,8 @@ Solutions are synced using LeetHub.
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/imroshan737-gif/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/imroshan737-gif/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
